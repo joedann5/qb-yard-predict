@@ -89,4 +89,4 @@ Pooled over their 301 games the gain is +2.1 yards (95% confidence interval roug
 ## Credits
 nflverse data via nflreadpy. Weather data by Open-Meteo.com (CC BY 4.0).
 Educational project; not advice of any kind.
-Built with AI assistance (Claude). [Add one honest line on what you wrote and tested yourself.]
+Built with AI assistance (Claude). I came up with the question, ran every backtest and weather download myself, and checked the results, including comparing Open-Meteo's weather for a game against AccuWeather. Claude helped write the code, which I read through and can explain.
